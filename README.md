@@ -1,5 +1,7 @@
 # Cherry API MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-baseco-cherry-api-mcp-65235cd0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-baseco-cherry-api-mcp-65235cd0)
+
 > Pay-as-you-go API and remote MCP server for fast video, image, and 262k-context chat generation — no subscriptions, no GPU ops.
 
 Cherry API gives developers and coding agents one key for image generation (`$0.01/image`), fast LTX video (`$0.01/s` SD, `$0.02/s` HD), **Cherry Video V2** native audio-video (`$0.03/s` SD, `$0.06/s` HD across 7 aspect ratios), and OpenAI-compatible 262k-context chat (`qwen3.8`). Connect directly from Claude Code or Cursor over remote Streamable HTTP MCP (`https://api.cherry.ai/mcp`), or call standard REST and OpenAI SDK endpoints at `https://api.cherry.ai/api/v1`. Prepaid credits start at `$10` with zero monthly minimums.
