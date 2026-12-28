@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.cherry/cherry-api",
   "title": "Cherry API",
-  "description": "Low-cost image ($0.01), LTX video ($0.01/s SD, $0.02/s HD), and 262k Qwen 3.8 chat via remote MCP.",
-  "version": "1.0.0",
-  "websiteUrl": "https://api.cherry.ai/docs#mcp",
+  "description": "Images $0.01. Video from: LTX $0.01/s, Cherry Video V2 $0.03/s, ref-to-video $0.04/s. Qwen 3.8 chat.",
+  "version": "1.1.0",
+  "websiteUrl": "https://api.cherry.ai/integrations/mcp",
   "remotes": [
     {
       "type": "streamable-http",
@@ -37,6 +37,7 @@
         "generate_image",
         "generate_video",
         "extend_video",
+        "generate_reference_video",
         "get_job",
         "chat_complete"
       ]
